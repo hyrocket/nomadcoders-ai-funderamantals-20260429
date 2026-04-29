@@ -1,0 +1,47 @@
+.screen-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px var(--horizontal-space);
+  background-color: var(--bg-surface);
+  margin-bottom: 8px;
+}
+
+.screen-header__title {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.2px;
+}
+
+.screen-header__icons {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  color: var(--text-secondary);
+}
+
+.screen-header__icons span {
+  margin-left: 0;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.screen-header__icons span:hover {
+  color: var(--accent);
+}
+
+@keyframes rotateCog {
+  from {
+    transform: none;
+  }
+  to {
+    transform: rotateZ(360deg);
+  }
+}
+
+.screen-header__icons .fa-cog:hover {
+  animation: rotateCog 1s linear infinite;
+}

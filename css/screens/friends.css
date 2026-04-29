@@ -1,0 +1,110 @@
+#friends-display-link {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  padding: 10px 14px;
+  background-color: var(--bg-elevated);
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin: 0 var(--horizontal-space) 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#friends-display-link i:first-child {
+  color: var(--accent);
+}
+
+#friends-display-link .fa-chevron-right {
+  margin-left: auto;
+  color: var(--text-muted);
+}
+
+.friends-screen {
+  padding: 0 var(--horizontal-space);
+}
+
+.friends-screen .user-component {
+  border-bottom: 1px solid var(--divider);
+}
+
+.friends-screen__channel {
+  margin-top: 18px;
+}
+
+.friends-screen__channel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--divider);
+}
+
+.friends-screen__channel-header i {
+  color: var(--text-muted);
+}
+
+.friends-screen__channel .user-component__column:last-child {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.friends-screen__channel .user-component__column:last-child > div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#splash-screen {
+  position: fixed;
+  inset: 0;
+  background-color: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  animation: splashFade 1.2s ease-in-out forwards;
+  pointer-events: none;
+}
+
+#splash-screen i {
+  font-size: 80px;
+  color: var(--accent);
+  animation: splashScale 1.2s ease-in-out forwards;
+}
+
+@keyframes splashScale {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  40%,
+  80% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.4);
+    opacity: 0;
+  }
+}
+
+@keyframes splashFade {
+  0%,
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    visibility: hidden;
+  }
+}

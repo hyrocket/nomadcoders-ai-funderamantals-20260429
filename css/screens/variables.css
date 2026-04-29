@@ -1,0 +1,33 @@
+:root {
+  /* WhatsApp dark theme palette */
+  --bg-primary: #0b141a;
+  --bg-surface: #111b21;
+  --bg-elevated: #202c33;
+  --bg-hover: #2a3942;
+  --bg-input: #2a3942;
+
+  /* Brand greens */
+  --accent: #00a884;
+  --accent-dim: #008f72;
+  --bubble-out: #005c4b;
+  --bubble-in: #202c33;
+
+  /* Text */
+  --text-primary: #e9edef;
+  --text-secondary: #8696a0;
+  --text-muted: #667781;
+  --text-on-accent: #ffffff;
+
+  /* Borders & dividers */
+  --divider: #222d34;
+  --border: #2a3942;
+
+  /* Status / utility */
+  --read: #53bdeb;
+  --danger: #f15c6d;
+
+  /* Spacing (compatible with original) */
+  --yellow: #00a884;
+  --horizontal-space: 18px;
+  --main-border: 1px solid var(--divider);
+}

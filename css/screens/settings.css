@@ -1,0 +1,49 @@
+.settings-list {
+  background-color: transparent;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 4px;
+}
+
+.settings__setting {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 4px;
+  border-bottom: 1px solid var(--divider);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.settings__setting:hover {
+  background-color: var(--bg-elevated);
+}
+
+.settings__setting:last-child {
+  border-bottom: none;
+}
+
+.settings__setting-column {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.settings__setting-column:first-child i {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-elevated);
+  color: var(--accent);
+  border-radius: 50%;
+  font-size: 16px;
+}
+
+.settings__setting-column:last-child {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
